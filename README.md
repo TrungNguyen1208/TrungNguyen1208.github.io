@@ -1,21 +1,24 @@
-# GPLX 600 marketing website
+# GetSimpleLife Studio website
 
-Vietnamese landing page for https://trungnguyen1208.github.io/.
+Vietnamese developer website for https://trungnguyen1208.github.io/, hosted via GitHub Pages from `main` at `/`.
+
+## Pages
+
+- `/` (`index.html`) — GetSimpleLife Studio hub showcasing all iOS apps.
+- `/gplx-600/` (`gplx-600/index.html`) — Dedicated landing page for **GPLX 600** (App Store ID `6760829134`).
+- `/thi-dau-thau/` (`thi-dau-thau/index.html`) — Dedicated landing page for **Ôn Thi Chứng Chỉ Đấu Thầu 430** (App Store ID `6847024777`).
 
 ## Preview
 
-Run `python3 -m http.server 8765 --directory website` from the app repository, then open http://localhost:8765. There is no build step, JavaScript, external font, analytics script, or runtime API dependency.
+Run `python3 -m http.server 8765` from this repository root, then open http://localhost:8765. There is no build step, JavaScript, external font, analytics script, or runtime API dependency.
 
-## Publish
+## Publishing notes
 
-This folder is the editable source copy. The live site is hosted separately at https://github.com/TrungNguyen1208/TrungNguyen1208.github.io, using GitHub Pages from `main` at `/`. Copy this folder's contents, including `.nojekyll`, into that repository root, review the diff, commit and push. Updating this folder in the iOS repository does not deploy the website.
-
-Preserve `app-ads.txt` and `robots.txt` exactly. After publishing, verify the homepage, stylesheet, images, existing App Store URL, and seller file over HTTPS.
+Preserve `app-ads.txt`, `robots.txt`, and `.nojekyll` at the repository root. After pushing to `main`, verify `/`, `/gplx-600/`, `/thi-dau-thau/`, `styles.css`, images, App Store links, and `app-ads.txt` over HTTPS.
 
 ## Design and assets
 
-Adapted from the user's selected MIT-licensed [iOS App Website](https://github.com/cameronshemilt/ios-app-website) template by Cameron Shemilt, revision `87ee9e16d28a6b706b2fcdd9c0bf4c8a7e859a0d`. The split hero, pill App Store action and restrained footer follow its components; the App Store SVG comes from its `public/app-store.svg`. See `THIRD-PARTY-NOTICES.txt` for the license. This site uses plain HTML/CSS so the existing GitHub Pages publishing setup keeps working.
+Adapted from the MIT-licensed [iOS App Website](https://github.com/cameronshemilt/ios-app-website) template by Cameron Shemilt, revision `87ee9e16d28a6b706b2fcdd9c0bf4c8a7e859a0d`. See `THIRD-PARTY-NOTICES.txt` for the license.
 
-The icon and screenshots come from this app's existing local assets in `CarDrivingTest/Resources/Assets.xcassets/Commons/logo.imageset/` and `screenshots/studio/public/screenshots/apple/iphone/vi/`. Screenshots are resized to WebP for web delivery without changing app content. Progress shown in screenshots is illustrative. New screenshots should retain their real aspect ratio and have meaningful Vietnamese alt text.
-
-Copy is based on the existing app metadata, not ratings, user counts, or performance claims. FAQ disclosures work with native HTML, including keyboard interaction. The page respects reduced motion and includes visible keyboard focus and a skip link.
+- GPLX 600 assets live in `assets/`.
+- Ôn Thi Chứng Chỉ Đấu Thầu 430 assets live in `assets/thi-dau-thau/` (converted to WebP from real iPhone screenshots while preserving aspect ratio).
