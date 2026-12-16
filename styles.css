@@ -303,8 +303,8 @@ h3 {
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
-  margin-top: 24px;
-  padding-top: 4px;
+  margin-top: auto;
+  padding-top: 24px;
 }
 .app-card-preview {
   padding: 20px 36px 0;
